@@ -102,5 +102,19 @@
   "via": "crossref",
   "license": "",
   "found_at": "2026-11-28T12:17+09:00"
+ },
+ {
+  "id": "doi:10.1186/s40359-026-05996-z",
+  "doi": "10.1186/s40359-026-05996-z",
+  "title": "Mental health experiences of youths with psychosis during the COVID-19 pandemic in Zimbabwe",
+  "authors": "Lloyd Dzapasi, Victoria M. Simms, Tichaona Gumunyu, Ritsuko Kakuma",
+  "source": "학자:Tom Shakespeare",
+  "source_name": "BMC Psychology",
+  "url": "https://doi.org/10.1186/s40359-026-05996-z",
+  "abstract": "The COVID-19 pandemic and associated lockdown measures disrupted health care, education, livelihoods, and social participation across communities. Youths living with psychosis may have been especially affected because recovery and stability often depend on continuous care, family support, peer connection, and access to community-based services. However, little is known about how youths with psychosis in Zimbabwe experienced the pandemic and related restrictions. This exploratory qualitative study was conducted in Harare, Zimbabwe. Thirty youths aged 18 to 24 years with a diagnosis of psychosis, recorded as being in remission and receiving support through the Friendship Bench, participated in in-depth telephone interviews. Interviews were conducted in Shona using a semi-structured guide, audio-recorded, transcribed verbatim, translated into English, and analysed using Braun and Clarke’s thematic analysis framework with a hybrid deductive-inductive coding approach. Three themes were identified. First, participants were aware of COVID-19 and preventive measures, but exposure to distressing and sometimes unverified information, especially through social media, intensified fear and uncertainty. Second, lockdown measures disrupted livelihoods, particularly among households dependent on informal work, contributing to financial strain and food insecurity. Third, restrictions limited community participation by interrupting church gatherings, peer support groups, movement, education, and income-generating activities, thereby weakening important social and recovery supports. The findings show that pandemic control measures affected youths with psychosis not only through concerns about infection, but also through disruptions to treatment, household income, social connection, and community-based recovery supports. Future emergency responses should be disability-inclusive, youth-sensitive, and grounded in local realities, with attention to continuity of mental health care, accessible risk communication, livelihood protection, and safe alternatives for peer and community support.",
+  "oa": true,
+  "license": "cc-by-nc-nd",
+  "via": "openalex",
+  "found_at": "2026-11-29T11:02+09:00"
  }
 ]
