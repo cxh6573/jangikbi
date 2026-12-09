@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-09",
+ "count": 2,
+ "items": [
+  {
+   "id": "doi:10.1080/09687599.2026.2774209",
+   "doi": "10.1080/09687599.2026.2774209",
+   "title": "The invisible faculty: autism, masking, and spatial justice in the university",
+   "authors": "Eric Vaz",
+   "source": "D&S",
+   "source_name": "Disability & Society",
+   "url": "https://doi.org/10.1080/09687599.2026.2774209",
+   "abstract": "",
+   "via": "crossref",
+   "license": "",
+   "found_at": "2026-12-09T14:40+09:00"
+  },
+  {
+   "id": "doi:10.1080/09687599.2026.2771816",
+   "doi": "10.1080/09687599.2026.2771816",
+   "title": "Reimagining the university: listening to the voices of disabled people through public/academic engagement",
+   "authors": "Navin Kikabhai",
+   "source": "D&S",
+   "source_name": "Disability & Society",
+   "url": "https://doi.org/10.1080/09687599.2026.2771816",
+   "abstract": "",
+   "via": "crossref",
+   "license": "",
+   "found_at": "2026-12-09T14:40+09:00"
+  }
+ ]
+}
